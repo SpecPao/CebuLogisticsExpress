@@ -1,0 +1,22 @@
+{
+  "name": "cebuexpress",
+  "version": "1.0.0",
+  "description": "CebuExpress - Cebu City Logistics Management System",
+  "private": true,
+  "scripts": {
+    "backend": "cd cebuexpress-backend && npm run dev",
+    "frontend": "cd cebuexpress-frontend && npm start",
+    "install-all": "npm install && cd cebuexpress-backend && npm install && cd ../cebuexpress-frontend && npm install",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [
+    "logistics",
+    "delivery",
+    "cebu",
+    "parcel",
+    "tracking"
+  ],
+  "devDependencies": {
+    "concurrently": "^7.5.0"
+  }
+}
